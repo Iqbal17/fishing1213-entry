@@ -24,6 +24,9 @@ offline from static files with no network requests and no libraries.
 Controls: mouse aim · hold/release Space or mouse to cast · Space/click to
 strike and reel · A/D lean · 1/2/3 spots · Q bait · B shop · M sound · R restart.
 
+Tip: rare species bite late and deep — save Glow Shrimp for after 19:30 at
+Lantern Reef, and never reel through a surge telegraph.
+
 ## Run it
 
 ```sh
